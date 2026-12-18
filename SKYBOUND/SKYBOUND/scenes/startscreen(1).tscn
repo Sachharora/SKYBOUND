@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c8pw764bch1vr"]
+
+[ext_resource type="Script" uid="uid://d0mraiw1cjxrb" path="res://scripts/startscreen.gd" id="1_qx56x"]
+[ext_resource type="FontFile" uid="uid://b2r368tji8t4e" path="res://brackeys_platformer_assets/brackeys_platformer_assets/fonts/PixelOperator8.ttf" id="2_m1yxm"]
+
+[node name="startscreen" type="Control" unique_id=1131580629]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_top = 16.0
+offset_right = -13.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qx56x")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1264882877]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 40
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=625866942]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_m1yxm")
+theme_override_font_sizes/font_size = 64
+text = "SKYBOUND"
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1220613402]
+custom_minimum_size = Vector2(300, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_m1yxm")
+theme_override_font_sizes/font_size = 32
+button_mask = 3
+text = "TAP TO PLAY"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_play_pressed"]

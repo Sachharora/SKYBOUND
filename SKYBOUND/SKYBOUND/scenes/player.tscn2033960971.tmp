@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dlnuic2kr72n2"]
+
+[ext_resource type="Script" uid="uid://bqj6i0xamdiog" path="res://scripts/player.gd" id="1_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://cmc6ie3us6k4u" path="res://luffy'forward.png" id="2_qhqgy"]
+[ext_resource type="Texture2D" uid="uid://qmif0imgsymq" path="res://download-removebg-preview.png" id="3_qlg0r"]
+[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://freesound_community-boing-101318.mp3" id="4_dqkch"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1rpve"]
+radius = 20.0
+height = 58.0
+
+[node name="player" type="CharacterBody2D" unique_id=88100027]
+z_index = 1
+position = Vector2(0, -1)
+script = ExtResource("1_qhqgy")
+SPEED = null
+acceleration = null
+deceleration = null
+JUMP_VELOCITY = null
+Wall_Jump_Velocity = null
+deaceleration_at_jump_release = null
+dash_speed = null
+dash_max_distance = null
+dash_cooldown = null
+allow_air_dash = null
+
+[node name="luffy" type="Sprite2D" parent="." unique_id=1952611975]
+position = Vector2(-14, -12)
+scale = Vector2(0.94, 0.94)
+texture = ExtResource("2_qhqgy")
+
+[node name="hat" type="Sprite2D" parent="luffy" unique_id=1630346736]
+position = Vector2(13.999999, -31.999998)
+scale = Vector2(0.398, 0.47)
+texture = ExtResource("3_qlg0r")
+
+[node name="hitbox" type="CollisionShape2D" parent="." unique_id=722370798]
+position = Vector2(4, -4)
+shape = SubResource("CapsuleShape2D_1rpve")
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="." unique_id=1588158881]
+stream = ExtResource("4_dqkch")
