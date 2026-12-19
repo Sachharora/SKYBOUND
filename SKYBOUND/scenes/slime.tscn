@@ -36,7 +36,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_da4t2")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"move",
 "speed": 5.0
 }]
 
@@ -44,15 +44,17 @@ animations = [{
 size = Vector2(36, 30)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ox1cn"]
-size = Vector2(34, 40)
+size = Vector2(44, 40)
 
 [node name="slime" type="CharacterBody2D" unique_id=1035100713]
+collision_layer = 2
 script = ExtResource("1_n6pvg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1360563368]
 position = Vector2(0, -30)
 scale = Vector2(2.5, 2.5)
 sprite_frames = SubResource("SpriteFrames_pr44h")
+animation = &"move"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845197697]
 position = Vector2(0, -15)
@@ -62,7 +64,7 @@ shape = SubResource("RectangleShape2D_xe3nk")
 collision_layer = 0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=574236909]
-position = Vector2(0, -15)
+position = Vector2(0, -20)
 shape = SubResource("RectangleShape2D_ox1cn")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=1356620798]

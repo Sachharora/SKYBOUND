@@ -1,21 +1,20 @@
 extends CharacterBody2D
 
-@export var speed := 60.0
+@export var speed:= 60
 var direction_facing := -1
 var dead := false
 
 func _ready() -> void:
 	$hitbox.body_entered.connect(_on_hit_area_body_entered)
-	$AnimatedSprite2D.play("default")
-
+	$AnimatedSprite2D.play("move")
 func _physics_process(delta: float) -> void:
-	if dead:
+	if dead == true:
 		return
-	if not is_on_floor():
+	if is_on_floor() == false:
 		velocity += get_gravity() * delta
 	velocity.x = direction_facing * speed
 	move_and_slide()
-	if is_on_wall() or (is_on_floor() and not $RayCast2D.is_colliding()):
+	if is_on_wall() == true or (is_on_floor()== true and $RayCast2D.is_colliding() == false):
 		turn()
 
 func turn() -> void:
@@ -27,7 +26,6 @@ func turn() -> void:
 func _on_hit_area_body_entered(body: Node2D) -> void:
 	if dead or not body.has_method("bounce"):
 		return
-	print("vy: ", body.velocity.y, "  player y: ", body.global_position.y, "  slime y: ", global_position.y)
 	#attack = stomping(landing on top)... if the player will touch anything else it will hurt and kill the player
 	if body.velocity.y > 0 and body.global_position.y < global_position.y - 40:
 		stomped(body)
