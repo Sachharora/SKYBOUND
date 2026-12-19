@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bfn4ad2720ek1"]
 
 [ext_resource type="Texture2D" uid="uid://ca0ryhu2yio57" path="res://brackeys_platformer_assets/portal-Sheet (1).png" id="1_v0xau"]
+[ext_resource type="Script" uid="uid://cultjun2t25kw" path="res://scenes/portal.gd" id="2_1ffj6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2sj2h"]
 atlas = ExtResource("1_v0xau")
@@ -66,11 +67,20 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox1cn"]
+size = Vector2(16, 40)
+
 [node name="portal" type="AnimatedSprite2D" unique_id=394415247]
-position = Vector2(9920.001, -2334)
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_vsnn8")
 autoplay = "default"
 frame = 7
 frame_progress = 1.0
 speed_scale = 2.0
+script = ExtResource("2_1ffj6")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1437040319]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=293202320]
+position = Vector2(-3.3333335, 2)
+shape = SubResource("RectangleShape2D_ox1cn")
