@@ -1,23 +1,23 @@
 [gd_scene format=3 uid="uid://dk3lwpf5rxbra"]
 
-[ext_resource type="Script" uid="uid://d1pe8angp2y45" path="res://slime.gd" id="1_4l1t8"]
-[ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/slime_green.png" id="2_ppcr1"]
-[ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/slick.mp3" id="3_jayke"]
+[ext_resource type="Script" uid="uid://d1pe8angp2y45" path="res://scripts/slime.gd" id="1_n6pvg"]
+[ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/slime_green.png" id="2_pjw23"]
+[ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/slick.mp3" id="3_2npkn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2002g"]
-atlas = ExtResource("2_ppcr1")
+atlas = ExtResource("2_pjw23")
 region = Rect2(0, 24, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bratd"]
-atlas = ExtResource("2_ppcr1")
+atlas = ExtResource("2_pjw23")
 region = Rect2(24, 24, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5b0gg"]
-atlas = ExtResource("2_ppcr1")
+atlas = ExtResource("2_pjw23")
 region = Rect2(48, 24, 24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_da4t2"]
-atlas = ExtResource("2_ppcr1")
+atlas = ExtResource("2_pjw23")
 region = Rect2(72, 24, 24, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pr44h"]
@@ -47,7 +47,7 @@ size = Vector2(36, 30)
 size = Vector2(34, 40)
 
 [node name="slime" type="CharacterBody2D" unique_id=1035100713]
-script = ExtResource("1_4l1t8")
+script = ExtResource("1_n6pvg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1360563368]
 position = Vector2(0, -30)
@@ -70,4 +70,4 @@ position = Vector2(-24, -10)
 target_position = Vector2(0, 40)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1098164093]
-stream = ExtResource("3_jayke")
+stream = ExtResource("3_2npkn")
