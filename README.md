@@ -19,6 +19,7 @@ when you hover over it)
 be on the web soon!
 
 Copyright © 2026 Sachh Arora. All Rights Reserved.
+
 No part of this work (including source code, text, graphics, audio, or data)
 may be accessed, copied, reproduced, distributed, modified, publicly displayed,
 or used for any personal, commercial, or AI-training purpose without the prior express
