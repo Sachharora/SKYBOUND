@@ -17,6 +17,7 @@ when you hover over it)
 6. The game should now run in debug mode, that is just for finding bugs,
 7. If you want to play it as a complete game, please wait, I hope that it will
 be on the web soon!
+
 Copyright © 2026 Sachh Arora. All Rights Reserved.
 No part of this work (including source code, text, graphics, audio, or data)
 may be accessed, copied, reproduced, distributed, modified, publicly displayed,
