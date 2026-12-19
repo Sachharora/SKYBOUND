@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://baw1nof2ldkl8"]
+
+[ext_resource type="Script" uid="uid://ysy170mht122" path="res://scripts/area_2d.gd" id="1_h36w5"]
+[ext_resource type="Texture2D" uid="uid://cet3ws0w3yn63" path="res://brackeys_platformer_assets/images__1_-removebg-preview.png" id="2_g82g3"]
+[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://freesound_community-boing-101318.mp3" id="3_g82g3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l5sgv"]
+size = Vector2(144.04288, 39.69998)
+
+[node name="trampoline" type="Area2D" unique_id=1313592752]
+script = ExtResource("1_h36w5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1743694050]
+position = Vector2(-4.7683716e-07, -1.999999)
+scale = Vector2(0.22435892, 0.31746027)
+shape = SubResource("RectangleShape2D_l5sgv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=444748313]
+position = Vector2(0, -1.0000076)
+scale = Vector2(0.13888887, 0.099999994)
+texture = ExtResource("2_g82g3")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1165105372]
+stream = ExtResource("3_g82g3")
+volume_db = -17.457
+pitch_scale = 0.69

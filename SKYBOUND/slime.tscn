@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dk3lwpf5rxbra"]
+
+[ext_resource type="Script" uid="uid://d1pe8angp2y45" path="res://slime.gd" id="1_4l1t8"]
+[ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/slime_green.png" id="2_ppcr1"]
+[ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/slick.mp3" id="3_jayke"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2002g"]
+atlas = ExtResource("2_ppcr1")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bratd"]
+atlas = ExtResource("2_ppcr1")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5b0gg"]
+atlas = ExtResource("2_ppcr1")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_da4t2"]
+atlas = ExtResource("2_ppcr1")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pr44h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2002g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bratd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5b0gg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_da4t2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xe3nk"]
+size = Vector2(36, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox1cn"]
+size = Vector2(34, 40)
+
+[node name="slime" type="CharacterBody2D" unique_id=1035100713]
+script = ExtResource("1_4l1t8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1360563368]
+position = Vector2(0, -30)
+scale = Vector2(2.5, 2.5)
+sprite_frames = SubResource("SpriteFrames_pr44h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845197697]
+position = Vector2(0, -15)
+shape = SubResource("RectangleShape2D_xe3nk")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=974577168]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=574236909]
+position = Vector2(0, -15)
+shape = SubResource("RectangleShape2D_ox1cn")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1356620798]
+position = Vector2(-24, -10)
+target_position = Vector2(0, 40)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1098164093]
+stream = ExtResource("3_jayke")
