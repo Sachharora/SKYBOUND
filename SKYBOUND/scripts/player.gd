@@ -10,7 +10,7 @@ const GAME_OVER = preload("res://scenes/GAME_OVER.tscn")
 @export var JUMP_VELOCITY := -600.0
 @export_range(0, 1) var deaceleration_at_jump_release := 0.5
 
-# Dash
+# Dash (a friend of mine coded this)
 @export_group("Dash")
 @export var dash_speed := 1000.0
 @export var dash_max_distance := 300.0
@@ -125,7 +125,7 @@ func _dash(delta: float) -> void:
 
 	if current_distance >= dash_max_distance or is_on_wall() or dash_elapsed > 0.6:
 		is_dashing = false
-		velocity.x = dash_direction * SPEED   # don't keep sliding at dash speed
+		velocity.x = dash_direction * SPEED   # dont keep sliding at dash speed
 		return
 
 	var curve_factor := 1.0

@@ -4,6 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/slime_green.png" id="2_pjw23"]
 [ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/slick.mp3" id="3_2npkn"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_n6pvg"]
+atlas = ExtResource("2_pjw23")
+region = Rect2(48, 48, 24, 24)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_2002g"]
 atlas = ExtResource("2_pjw23")
 region = Rect2(0, 24, 24, 24)
@@ -22,6 +26,14 @@ region = Rect2(72, 24, 24, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_pr44h"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n6pvg")
+}],
+"loop": 1,
+"name": &"die",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2002g")
@@ -54,7 +66,7 @@ script = ExtResource("1_n6pvg")
 position = Vector2(0, -30)
 scale = Vector2(2.5, 2.5)
 sprite_frames = SubResource("SpriteFrames_pr44h")
-animation = &"move"
+animation = &"die"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1845197697]
 position = Vector2(0, -15)

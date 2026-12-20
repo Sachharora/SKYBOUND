@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-@export var speed:= 60
-var direction_facing := -1
+@export var speed= 60
+var direction_facing = -1
 var dead := false
 
 func _ready() -> void:
@@ -35,12 +35,7 @@ func _on_hit_area_body_entered(body: Node2D) -> void:
 func stomped(player: Node2D) -> void:
 	dead = true
 	player.bounce(450)
-	$CollisionShape2D.set_deferred("disabled", true)
-	$hitbox/CollisionShape2D.set_deferred("disabled", true)
+	$CollisionShape2D.set_deferred("disabled",true)
+	$hitbox/CollisionShape2D.set_deferred("disabled",true)
 	$AudioStreamPlayer.play()
-	var stomp_tween := create_tween()
-	stomp_tween.tween_property($AnimatedSprite2D, "scale", Vector2(2.5, 0.2), 0.15)
-	await stomp_tween.finished
-	$AnimatedSprite2D.hide()
-	await $AudioStreamPlayer.finished
-	queue_free()
+	$AnimatedSprite2D.plsy("die")
