@@ -38,4 +38,4 @@ func stomped(player: Node2D) -> void:
 	$CollisionShape2D.set_deferred("disabled",true)
 	$hitbox/CollisionShape2D.set_deferred("disabled",true)
 	$AudioStreamPlayer.play()
-	$AnimatedSprite2D.plsy("die")
+	$AnimatedSprite2D.play("die")

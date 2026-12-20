@@ -9,4 +9,5 @@ func _on_body_entered(body: Node2D) -> void:
 	if used== true or not body.has_method("bounce"):
 		return
 	used = true
+	Global.current_level = Global.current_level +1
 	get_tree().change_scene_to_file.call_deferred(next_level)

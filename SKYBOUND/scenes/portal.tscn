@@ -74,10 +74,9 @@ size = Vector2(16, 40)
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_vsnn8")
 autoplay = "default"
-frame = 7
-frame_progress = 1.0
 speed_scale = 2.0
 script = ExtResource("2_1ffj6")
+next_level = "uid://chijbmklyehgp"
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1437040319]
 

@@ -237,83 +237,83 @@ autoplay = true
 position = Vector2(-260, -38)
 shape = SubResource("WorldBoundaryShape2D_ox1cn")
 
-[node name="coins collection" type="Node2D" parent="." unique_id=1335548823]
+[node name="coins_collection" type="Node2D" parent="." unique_id=1335548823]
 
-[node name="coins" parent="coins collection" unique_id=1426709915 instance=ExtResource("10_dqu65")]
+[node name="coins" parent="coins_collection" unique_id=1426709915 instance=ExtResource("10_dqu65")]
 position = Vector2(98, -212.00002)
 
-[node name="coins2" parent="coins collection" unique_id=615575307 instance=ExtResource("10_dqu65")]
+[node name="coins2" parent="coins_collection" unique_id=615575307 instance=ExtResource("10_dqu65")]
 position = Vector2(164, -212)
 
-[node name="coins3" parent="coins collection" unique_id=971617590 instance=ExtResource("10_dqu65")]
+[node name="coins3" parent="coins_collection" unique_id=971617590 instance=ExtResource("10_dqu65")]
 position = Vector2(600, -161.00003)
 
-[node name="coins4" parent="coins collection" unique_id=1022341359 instance=ExtResource("10_dqu65")]
+[node name="coins4" parent="coins_collection" unique_id=1022341359 instance=ExtResource("10_dqu65")]
 position = Vector2(302, -212)
 
-[node name="coins5" parent="coins collection" unique_id=185333927 instance=ExtResource("10_dqu65")]
+[node name="coins5" parent="coins_collection" unique_id=185333927 instance=ExtResource("10_dqu65")]
 position = Vector2(235, -212)
 
-[node name="coins6" parent="coins collection" unique_id=2020969280 instance=ExtResource("10_dqu65")]
+[node name="coins6" parent="coins_collection" unique_id=2020969280 instance=ExtResource("10_dqu65")]
 position = Vector2(668, -161)
 
-[node name="coins8" parent="coins collection" unique_id=2104724313 instance=ExtResource("10_dqu65")]
+[node name="coins8" parent="coins_collection" unique_id=2104724313 instance=ExtResource("10_dqu65")]
 position = Vector2(6169, -922.99994)
 
-[node name="coins9" parent="coins collection" unique_id=1443419114 instance=ExtResource("10_dqu65")]
+[node name="coins9" parent="coins_collection" unique_id=1443419114 instance=ExtResource("10_dqu65")]
 position = Vector2(4195.0005, -734)
 
-[node name="coins10" parent="coins collection" unique_id=271514036 instance=ExtResource("10_dqu65")]
+[node name="coins10" parent="coins_collection" unique_id=271514036 instance=ExtResource("10_dqu65")]
 position = Vector2(3162, -612)
 
-[node name="coins11" parent="coins collection" unique_id=279144629 instance=ExtResource("10_dqu65")]
+[node name="coins11" parent="coins_collection" unique_id=279144629 instance=ExtResource("10_dqu65")]
 position = Vector2(2533, -228)
 
-[node name="coins20" parent="coins collection" unique_id=321011000 instance=ExtResource("10_dqu65")]
+[node name="coins20" parent="coins_collection" unique_id=321011000 instance=ExtResource("10_dqu65")]
 position = Vector2(6297, -922.9999)
 scale = Vector2(4.9999995, 4.9999995)
 
-[node name="coins7" parent="coins collection" unique_id=1666558299 instance=ExtResource("10_dqu65")]
+[node name="coins7" parent="coins_collection" unique_id=1666558299 instance=ExtResource("10_dqu65")]
 position = Vector2(6232, -922.9999)
 scale = Vector2(4.9999995, 4.9999995)
 
-[node name="coins12" parent="coins collection" unique_id=897603979 instance=ExtResource("10_dqu65")]
+[node name="coins12" parent="coins_collection" unique_id=897603979 instance=ExtResource("10_dqu65")]
 position = Vector2(2462, -228)
 
-[node name="coins13" parent="coins collection" unique_id=621039831 instance=ExtResource("10_dqu65")]
+[node name="coins13" parent="coins_collection" unique_id=621039831 instance=ExtResource("10_dqu65")]
 position = Vector2(1054.0001, -156)
 
-[node name="coins14" parent="coins collection" unique_id=359653828 instance=ExtResource("10_dqu65")]
+[node name="coins14" parent="coins_collection" unique_id=359653828 instance=ExtResource("10_dqu65")]
 position = Vector2(4127.0005, -734.00006)
 
-[node name="coins15" parent="coins collection" unique_id=1308685060 instance=ExtResource("10_dqu65")]
+[node name="coins15" parent="coins_collection" unique_id=1308685060 instance=ExtResource("10_dqu65")]
 position = Vector2(6108.9995, -922.99994)
 
-[node name="coins16" parent="coins collection" unique_id=1322142385 instance=ExtResource("10_dqu65")]
+[node name="coins16" parent="coins_collection" unique_id=1322142385 instance=ExtResource("10_dqu65")]
 position = Vector2(1621, -346)
 
-[node name="coins17" parent="coins collection" unique_id=428713565 instance=ExtResource("10_dqu65")]
+[node name="coins17" parent="coins_collection" unique_id=428713565 instance=ExtResource("10_dqu65")]
 position = Vector2(1113, -156)
 
-[node name="coins18" parent="coins collection" unique_id=564066034 instance=ExtResource("10_dqu65")]
+[node name="coins18" parent="coins_collection" unique_id=564066034 instance=ExtResource("10_dqu65")]
 position = Vector2(994.99994, -156.00002)
 
-[node name="coins19" parent="coins collection" unique_id=424539813 instance=ExtResource("10_dqu65")]
+[node name="coins19" parent="coins_collection" unique_id=424539813 instance=ExtResource("10_dqu65")]
 position = Vector2(1561, -346)
 
-[node name="coins21" parent="coins collection" unique_id=579779163 instance=ExtResource("10_dqu65")]
+[node name="coins21" parent="coins_collection" unique_id=579779163 instance=ExtResource("10_dqu65")]
 position = Vector2(1495, -346)
 
-[node name="coins22" parent="coins collection" unique_id=1259303934 instance=ExtResource("10_dqu65")]
+[node name="coins22" parent="coins_collection" unique_id=1259303934 instance=ExtResource("10_dqu65")]
 position = Vector2(1438, -346)
 
-[node name="coins23" parent="coins collection" unique_id=1837274168 instance=ExtResource("10_dqu65")]
+[node name="coins23" parent="coins_collection" unique_id=1837274168 instance=ExtResource("10_dqu65")]
 position = Vector2(1376, -346)
 
-[node name="coins24" parent="coins collection" unique_id=335096827 instance=ExtResource("10_dqu65")]
+[node name="coins24" parent="coins_collection" unique_id=335096827 instance=ExtResource("10_dqu65")]
 position = Vector2(2677, -244.99998)
 
-[node name="coins25" parent="coins collection" unique_id=639554279 instance=ExtResource("10_dqu65")]
+[node name="coins25" parent="coins_collection" unique_id=639554279 instance=ExtResource("10_dqu65")]
 position = Vector2(4257, -734)
 
 [node name="slimecollection" type="Node2D" parent="." unique_id=479029293]
