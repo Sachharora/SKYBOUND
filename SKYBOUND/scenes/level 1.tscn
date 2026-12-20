@@ -320,25 +320,25 @@ position = Vector2(4257, -734)
 position = Vector2(142, 19)
 
 [node name="slime8" parent="slimecollection" unique_id=1035100713 instance=ExtResource("7_2sj2h")]
-position = Vector2(7644, -1790)
+position = Vector2(7641, -1801)
 
 [node name="slime" parent="slimecollection" unique_id=1834014109 instance=ExtResource("7_2sj2h")]
 position = Vector2(5021, -899)
 
 [node name="slime5" parent="slimecollection" unique_id=465662694 instance=ExtResource("7_2sj2h")]
-position = Vector2(6686, -958)
+position = Vector2(6679, -974)
 
 [node name="slime6" parent="slimecollection" unique_id=879571438 instance=ExtResource("7_2sj2h")]
-position = Vector2(5788, -767)
+position = Vector2(5773, -724)
 
 [node name="slime2" parent="slimecollection" unique_id=1180830304 instance=ExtResource("7_2sj2h")]
-position = Vector2(6298, -896)
+position = Vector2(6229, -913)
 
 [node name="slime3" parent="slimecollection" unique_id=2035725515 instance=ExtResource("7_2sj2h")]
 position = Vector2(4381, -773)
 
 [node name="slime4" parent="slimecollection" unique_id=1779363700 instance=ExtResource("7_2sj2h")]
-position = Vector2(4705, -708)
+position = Vector2(4567, -719)
 
 [node name="slime7" parent="slimecollection" unique_id=1775022061 instance=ExtResource("7_2sj2h")]
-position = Vector2(8673, -2047)
+position = Vector2(8600, -2065)
