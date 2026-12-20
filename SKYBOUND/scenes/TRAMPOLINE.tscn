@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://baw1nof2ldkl8"]
 
 [ext_resource type="Script" uid="uid://ysy170mht122" path="res://scripts/area_2d.gd" id="1_h36w5"]
-[ext_resource type="Texture2D" uid="uid://cet3ws0w3yn63" path="res://brackeys_platformer_assets/images__1_-removebg-preview.png" id="2_g82g3"]
-[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://freesound_community-boing-101318.mp3" id="3_g82g3"]
+[ext_resource type="Texture2D" uid="uid://cet3ws0w3yn63" path="res://assets/sprites/images__1_-removebg-preview.png" id="2_g82g3"]
+[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://assets/sounds/freesound_community-boing-101318.mp3" id="3_g82g3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_l5sgv"]
 size = Vector2(144.04288, 39.69998)

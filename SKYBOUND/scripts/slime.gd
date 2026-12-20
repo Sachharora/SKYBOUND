@@ -27,7 +27,7 @@ func _on_hit_area_body_entered(body: Node2D) -> void:
 	if dead or not body.has_method("bounce"):
 		return
 	#attack = stomping(landing on top)... if the player will touch anything else it will hurt and kill the player
-	if body.velocity.y > 0 and body.global_position.y < global_position.y - 40:
+	if body.global_position.y < global_position.y -40:
 		stomped(body)
 	else:
 		body.die()

@@ -10,5 +10,6 @@ func _ready() -> void:
 	$VBoxContainer/Button.pressed.connect(_on_play_again_pressed)
 
 func _on_play_again_pressed() -> void:
+	Global.click_button_tap_sound()
 	get_tree().paused = false
 	get_tree().reload_current_scene() 

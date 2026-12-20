@@ -4,9 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://drwqwei357vtk" path="res://scenes/level2trampoline.tscn" id="2_6cvei"]
 [ext_resource type="PackedScene" uid="uid://dlnuic2kr72n2" path="res://scenes/player.tscn" id="2_que50"]
 [ext_resource type="PackedScene" uid="uid://dl1mw0f3jts7q" path="res://scenes/hud.tscn" id="3_hey2k"]
-[ext_resource type="Texture2D" uid="uid://bnrush1ibk4gw" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/world_tileset.png" id="4_172wr"]
+[ext_resource type="Texture2D" uid="uid://bnrush1ibk4gw" path="res://assets/sprites/world_tileset.png" id="4_172wr"]
 [ext_resource type="PackedScene" uid="uid://bfn4ad2720ek1" path="res://scenes/portal.tscn" id="6_fldb1"]
-[ext_resource type="AudioStream" uid="uid://c5shsj31tbn30" path="res://supracode-classic-platformer-music-398932.mp3" id="7_guvtl"]
+[ext_resource type="AudioStream" uid="uid://c5shsj31tbn30" path="res://assets/sounds/supracode-classic-platformer-music-398932.mp3" id="7_guvtl"]
 [ext_resource type="PackedScene" uid="uid://b83bnnkcf3r5j" path="res://scenes/coins.tscn" id="8_ne2mo"]
 [ext_resource type="PackedScene" uid="uid://dk3lwpf5rxbra" path="res://scenes/slime.tscn" id="9_6cvei"]
 

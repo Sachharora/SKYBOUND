@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b83bnnkcf3r5j"]
 
-[ext_resource type="Texture2D" uid="uid://cvqotwurpuwr0" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/coin.png" id="1_0wmmx"]
+[ext_resource type="Texture2D" uid="uid://cvqotwurpuwr0" path="res://assets/sprites/coin.png" id="1_0wmmx"]
 [ext_resource type="Script" uid="uid://hg38j1a0661b" path="res://scripts/coins.gd" id="1_fxnh4"]
-[ext_resource type="AudioStream" uid="uid://d3jgqgvk2s65u" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/coin.wav" id="2_o4aag"]
+[ext_resource type="AudioStream" uid="uid://d3jgqgvk2s65u" path="res://assets/sounds/coin.wav" id="2_o4aag"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ox1cn"]
 radius = 7.0

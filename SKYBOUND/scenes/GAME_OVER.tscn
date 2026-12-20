@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bgcp0hk8ixyea"]
 
 [ext_resource type="Script" uid="uid://c4it8tmegkebu" path="res://scripts/game_over.gd" id="1_g7k86"]
-[ext_resource type="FontFile" uid="uid://b2r368tji8t4e" path="res://brackeys_platformer_assets/brackeys_platformer_assets/fonts/PixelOperator8.ttf" id="2_0assf"]
-[ext_resource type="AudioStream" uid="uid://c5jxbguadbmux" path="res://brackeys_platformer_assets/GTA WASTED.mp3" id="3_fdu18"]
+[ext_resource type="FontFile" uid="uid://b2r368tji8t4e" path="res://assets/fonts/PixelOperator8.ttf" id="2_0assf"]
+[ext_resource type="AudioStream" uid="uid://c5jxbguadbmux" path="res://assets/music/GTA WASTED.mp3" id="3_fdu18"]
 
 [node name="GameOver" type="CanvasLayer" unique_id=763153621]
 process_mode = 3

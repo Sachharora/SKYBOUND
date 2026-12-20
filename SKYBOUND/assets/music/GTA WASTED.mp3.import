@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5jxbguadbmux"
+path="res://.godot/imported/GTA WASTED.mp3-26dfa43173309a5217d1c18c3be61af7.mp3str"
+
+[deps]
+
+source_file="res://assets/music/GTA WASTED.mp3"
+dest_files=["res://.godot/imported/GTA WASTED.mp3-26dfa43173309a5217d1c18c3be61af7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

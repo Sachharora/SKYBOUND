@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c8pw764bch1vr"]
 
 [ext_resource type="Script" uid="uid://d0mraiw1cjxrb" path="res://scripts/startscreen.gd" id="1_qx56x"]
-[ext_resource type="FontFile" uid="uid://b2r368tji8t4e" path="res://brackeys_platformer_assets/brackeys_platformer_assets/fonts/PixelOperator8.ttf" id="2_m1yxm"]
+[ext_resource type="FontFile" uid="uid://b2r368tji8t4e" path="res://assets/fonts/PixelOperator8.ttf" id="2_m1yxm"]
 
 [node name="startscreen" type="Control" unique_id=1131580629]
 layout_mode = 3

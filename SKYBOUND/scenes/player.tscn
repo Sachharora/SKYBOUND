@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dlnuic2kr72n2"]
 
 [ext_resource type="Script" uid="uid://bqj6i0xamdiog" path="res://scripts/player.gd" id="1_qhqgy"]
-[ext_resource type="Texture2D" uid="uid://cmc6ie3us6k4u" path="res://luffy'forward.png" id="2_qhqgy"]
-[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://freesound_community-boing-101318.mp3" id="4_dqkch"]
-[ext_resource type="AudioStream" uid="uid://dim3ofg636naf" path="res://brackeys_platformer_assets/soundreality-whoosh-bamboo-389752_hA2CDRsL.mp3" id="4_qlg0r"]
+[ext_resource type="Texture2D" uid="uid://cmc6ie3us6k4u" path="res://assets/sprites/luffy'forward.png" id="2_qhqgy"]
+[ext_resource type="AudioStream" uid="uid://bsqrscr8t0aup" path="res://assets/sounds/freesound_community-boing-101318.mp3" id="4_dqkch"]
+[ext_resource type="AudioStream" uid="uid://dim3ofg636naf" path="res://assets/music/soundreality-whoosh-bamboo-389752_hA2CDRsL.mp3" id="4_qlg0r"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1rpve"]
 radius = 20.0

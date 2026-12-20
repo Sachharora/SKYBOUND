@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dk3lwpf5rxbra"]
 
 [ext_resource type="Script" uid="uid://d1pe8angp2y45" path="res://scripts/slime.gd" id="1_n6pvg"]
-[ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sprites/slime_green.png" id="2_pjw23"]
-[ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://brackeys_platformer_assets/brackeys_platformer_assets/sounds/slick.mp3" id="3_2npkn"]
+[ext_resource type="Texture2D" uid="uid://c2bdftm6yfski" path="res://assets/sprites/slime_green.png" id="2_pjw23"]
+[ext_resource type="AudioStream" uid="uid://dvajqnxmehs1s" path="res://assets/sounds/slick.mp3" id="3_2npkn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_n6pvg"]
 atlas = ExtResource("2_pjw23")

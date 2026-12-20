@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://djm4b62meagej"]
 
-[ext_resource type="Texture2D" uid="uid://do5og2y3euld2" path="res://png/0.png" id="2_llcxi"]
-[ext_resource type="Texture2D" uid="uid://d0in61obd8ln4" path="res://png/1.png" id="2_opv8y"]
-[ext_resource type="Texture2D" uid="uid://cc7lp048hpbpw" path="res://png/2.png" id="3_4j2lk"]
-[ext_resource type="Texture2D" uid="uid://dfjsmh8fo3duj" path="res://png/3.png" id="4_bh54y"]
+[ext_resource type="Texture2D" uid="uid://do5og2y3euld2" path="res://assets/sprites/png/0.png" id="2_llcxi"]
+[ext_resource type="Texture2D" uid="uid://d0in61obd8ln4" path="res://assets/sprites/png/1.png" id="2_opv8y"]
+[ext_resource type="Texture2D" uid="uid://cc7lp048hpbpw" path="res://assets/sprites/png/2.png" id="3_4j2lk"]
+[ext_resource type="Texture2D" uid="uid://dfjsmh8fo3duj" path="res://assets/sprites/png/3.png" id="4_bh54y"]
 
 [node name="ParallaxBackground" type="ParallaxBackground" unique_id=695545426]
 
