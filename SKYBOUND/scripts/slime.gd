@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var speed= 60
-var direction_facing = -1
+var direction_facing = 1
 var dead := false
 
 func _ready() -> void:
@@ -19,7 +19,7 @@ func _physics_process(delta: float) -> void:
 
 func turn() -> void:
 	direction_facing *= -1
-	$AnimatedSprite2D.flip_h = direction_facing > 0
+	$AnimatedSprite2D.flip_h = direction_facing < 0
 	$RayCast2D.position.x = absf($RayCast2D.position.x) * direction_facing
 	$RayCast2D.force_raycast_update()
 

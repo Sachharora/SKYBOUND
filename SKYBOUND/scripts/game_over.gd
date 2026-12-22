@@ -1,7 +1,7 @@
 extends CanvasLayer
 
 func _ready() -> void:
-	# stop the level music
+	# stop the level music currently going on
 	var music = get_tree().current_scene.get_node_or_null("AudioStreamPlayer")
 	if music:
 		music.stop()

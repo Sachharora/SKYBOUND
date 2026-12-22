@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://chijbmklyehgp"]
 
 [ext_resource type="PackedScene" uid="uid://djm4b62meagej" path="res://scenes/parallax_bg.tscn" id="1_6cvei"]
-[ext_resource type="PackedScene" uid="uid://drwqwei357vtk" path="res://scenes/level2trampoline.tscn" id="2_6cvei"]
 [ext_resource type="PackedScene" uid="uid://dlnuic2kr72n2" path="res://scenes/player.tscn" id="2_que50"]
 [ext_resource type="PackedScene" uid="uid://dl1mw0f3jts7q" path="res://scenes/hud.tscn" id="3_hey2k"]
 [ext_resource type="Texture2D" uid="uid://bnrush1ibk4gw" path="res://assets/sprites/world_tileset.png" id="4_172wr"]
@@ -9,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://c5shsj31tbn30" path="res://assets/sounds/supracode-classic-platformer-music-398932.mp3" id="7_guvtl"]
 [ext_resource type="PackedScene" uid="uid://b83bnnkcf3r5j" path="res://scenes/coins.tscn" id="8_ne2mo"]
 [ext_resource type="PackedScene" uid="uid://dk3lwpf5rxbra" path="res://scenes/slime.tscn" id="9_6cvei"]
+[ext_resource type="PackedScene" uid="uid://baw1nof2ldkl8" path="res://scenes/TRAMPOLINE.tscn" id="9_que50"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yqjtg"]
 texture = ExtResource("4_172wr")
@@ -198,10 +198,6 @@ distance = 8.0
 offset = Vector2(0, -200)
 transform = Transform2D(1, 0, 0, 1, 0, -200)
 
-[node name="trampoline" parent="." unique_id=1313592752 instance=ExtResource("2_6cvei")]
-position = Vector2(5242, -84)
-scale = Vector2(4, 4)
-
 [node name="player" parent="." unique_id=88100027 instance=ExtResource("2_que50")]
 position = Vector2(-145, -337)
 
@@ -349,3 +345,8 @@ position = Vector2(8415, -1278)
 
 [node name="slime14" parent="slime_collection" unique_id=1814271917 instance=ExtResource("9_6cvei")]
 position = Vector2(7069, -1022)
+
+[node name="trampoline" parent="." unique_id=1313592752 instance=ExtResource("9_que50")]
+position = Vector2(5247, -89)
+scale = Vector2(4, 4)
+BOUNCE = -1600

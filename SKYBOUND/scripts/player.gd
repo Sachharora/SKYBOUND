@@ -2,7 +2,8 @@ extends CharacterBody2D
 
 var dead = false
 const GAME_OVER = preload("res://scenes/GAME_OVER.tscn")
-
+@export var left_limit = -275
+@export var down_fall_limit = 1500
 @export var SPEED := 300.0
 @export_range(0, 1) var acceleration := 0.1
 @export_range(0, 1) var deceleration := 0.1
@@ -73,11 +74,9 @@ func _physics_process(delta: float) -> void:
 		_handle_horizontal_movement(direction)
 
 	# Death coordinates
-	if global_position.x > 9900:
+	if global_position.x < left_limit:
 		die()
-	if global_position.x < -275:
-		die()
-	if global_position.y > 1500:
+	if global_position.y > down_fall_limit:
 		die()
 		
 	move_and_slide()

@@ -5,7 +5,6 @@ const click_sound = preload("res://assets/sounds/tap.wav")
 func new_game() ->void:
 	score = 0 
 	current_level = 1
-
 func click_button_tap_sound() -> void:
 	var sound_player = AudioStreamPlayer.new()
 	sound_player.stream = click_sound
