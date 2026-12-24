@@ -8,7 +8,7 @@ func _ready() -> void:
 func on_body_entered(body : Node2D):
 	if body.has_method("die"):
 		body.die()
-
+		
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass

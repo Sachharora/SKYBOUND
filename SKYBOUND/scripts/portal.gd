@@ -10,4 +10,5 @@ func _on_body_entered(body: Node2D) -> void:
 		return
 	used = true
 	Global.current_level = Global.current_level +1
+	Global.levelstartscore = Global.score
 	get_tree().change_scene_to_file.call_deferred(next_level)

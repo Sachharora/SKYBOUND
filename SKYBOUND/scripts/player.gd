@@ -85,8 +85,7 @@ func die() -> void:
 	if dead:
 		return
 	dead = true
-	Global.score = 0
-
+	Global.score = Global.levelstartscore
 	get_tree().current_scene.add_child.call_deferred(GAME_OVER.instantiate())
 
 
