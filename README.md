@@ -19,6 +19,11 @@ when you hover over it)
 8. If you want to play it as a complete game, please wait, I hope that it will
 be on the web soon!
 
+how to play:
+WASD/arrow keys to move(only A and D or left or right work as it is a 2D game)
+Space- jump
+Left shift/right click to dash
+
 Copyright © 2026 Sachh Arora. All Rights Reserved.
 
 No part of this work (including source code, text, graphics, audio, or data)
