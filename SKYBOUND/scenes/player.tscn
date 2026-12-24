@@ -13,6 +13,19 @@ height = 58.0
 z_index = 1
 position = Vector2(0, -1)
 script = ExtResource("1_qhqgy")
+coyote = null
+jump_buffer = null
+left_limit = null
+down_fall_limit = null
+SPEED = null
+acceleration = null
+deceleration = null
+JUMP_VELOCITY = null
+deaceleration_at_jump_release = null
+dash_speed = null
+dash_max_distance = null
+dash_cooldown = null
+allow_air_dash = null
 
 [node name="luffy" type="Sprite2D" parent="." unique_id=1952611975]
 position = Vector2(5, -1)

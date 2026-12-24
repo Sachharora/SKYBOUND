@@ -1,9 +1,14 @@
+
 extends CharacterBody2D
 
 var dead = false
+@export var coyote: float = 0.1
+@export var jump_buffer: float = 0.1
+var coyote_timer: float = 0.0
+var jumpbuffer: float = 0.0
 const GAME_OVER = preload("res://scenes/GAME_OVER.tscn")
-@export var left_limit = -275
-@export var down_fall_limit = 1500
+@export var left_limit:float  = -275.0
+@export var down_fall_limit: float = 1500.0
 @export var SPEED := 300.0
 @export_range(0, 1) var acceleration := 0.1
 @export_range(0, 1) var deceleration := 0.1
@@ -26,17 +31,29 @@ var dash_elapsed := 0.0
 var air_dash_used := false
 
 
-
-#basic movement 
+# basic movement
 
 func _apply_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
 
-func _handle_jump() -> void:
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
+func _handle_jump(delta: float) -> void:
+
+	if is_on_floor():
+		coyote_timer = coyote
+	else:
+		coyote_timer -= delta
+
+	if Input.is_action_just_pressed("ui_accept"):
+		jumpbuffer = jump_buffer
+	else:
+		jumpbuffer -= delta
+
+	if jumpbuffer > 0 and coyote_timer > 0:
 		velocity.y = JUMP_VELOCITY
+		jumpbuffer = 0
+		coyote_timer = 0
 
 	if Input.is_action_just_released("ui_accept") and velocity.y < 0:
 		velocity.y *= deaceleration_at_jump_release
@@ -60,7 +77,7 @@ func _physics_process(delta: float) -> void:
 	# Dash bookkeeping
 	if is_on_floor():
 		air_dash_used = false
-	
+
 	if dash_timer > 0:
 		dash_timer -= delta
 
@@ -70,7 +87,7 @@ func _physics_process(delta: float) -> void:
 		_dash(delta)
 	else:
 		_apply_gravity(delta)
-		_handle_jump()
+		_handle_jump(delta)
 		_handle_horizontal_movement(direction)
 
 	# Death coordinates
@@ -78,27 +95,27 @@ func _physics_process(delta: float) -> void:
 		die()
 	if global_position.y > down_fall_limit:
 		die()
-		
+
 	move_and_slide()
-	
+
+
 func die() -> void:
 	if dead:
 		return
 	dead = true
-	Global.score = Global.levelstartscore
 	get_tree().current_scene.add_child.call_deferred(GAME_OVER.instantiate())
 
 
-# Dash 
+# Dash
 
 func _dash_input(direction: float) -> void:
-	
+
 	if not Input.is_action_just_pressed("dash"):
 		return
-	
+
 	if is_dashing or dash_timer > 0:
 		return
-	
+
 	if not is_on_floor():
 		if not allow_air_dash or air_dash_used:
 			return
@@ -109,11 +126,12 @@ func _dash_input(direction: float) -> void:
 	dash_start_position = position.x
 	dash_elapsed = 0.0
 	dash_timer = dash_cooldown
-	
+
 	if direction != 0:
 		dash_direction = sign(direction)
 	else:
 		dash_direction = -1 if $luffy.flip_h else 1
+
 	$luffy.flip_h = dash_direction < 0
 
 
@@ -123,14 +141,16 @@ func _dash(delta: float) -> void:
 
 	if current_distance >= dash_max_distance or is_on_wall() or dash_elapsed > 0.6:
 		is_dashing = false
-		velocity.x = dash_direction * SPEED   # dont keep sliding at dash speed
+		velocity.x = dash_direction * SPEED
 		return
 
 	var curve_factor := 1.0
 	if dash_curve:
 		curve_factor = dash_curve.sample(current_distance / dash_max_distance)
+
 	velocity.x = dash_direction * dash_speed * curve_factor
-	velocity.y = 0   # no gravity while dashing
+	velocity.y = 0
+
 
 func bounce(strength: float) -> void:
 	velocity.y = -strength

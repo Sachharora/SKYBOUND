@@ -1,5 +1,5 @@
 extends Node
-var score=0
+var score: int=0
 var levelstartscore=0
 var current_level = 1
 const click_sound = preload("res://assets/sounds/tap.wav")
