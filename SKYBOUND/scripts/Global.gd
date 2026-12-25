@@ -7,6 +7,7 @@ func new_game() ->void:
 	score = 0 
 	current_level = 1
 	levelstartscore = 0
+	intro_showed_for = 0
 func click_button_tap_sound() -> void:
 	var sound_player = AudioStreamPlayer.new()
 	sound_player.stream = click_sound
@@ -26,7 +27,8 @@ var stone_colours = [
 	]
 var level_start_lines = [
 	"Your journey begins here. Deep within the very first land lies the first stone I need you to acquire. Retrieve it and I shall reward you.",
-	"The next stone lies in the coldest of your world, the journey might be more difficult, but do dot dare to dissapoint me or THE INEVITABLE HAPPENS",
+	"The next stone lies in the coldest of your world, the journey might be more difficult, but do n
+	ot dare to dissapoint me or THE INEVITABLE HAPPENS",
 	"The third stone lies in the confinement of a very dangerous being, don't let your guard down",
 	"The mind stone currently lies in the body of a piece of machinery who doesn't understand mercy. Retrieve it.",
 	"You have come too far to fail now. The soul stone lies on the corrupted planet of Vormir, A soul for a soul.",
@@ -39,8 +41,9 @@ var level_end_lines = [
 	"Five stones. One final mission remains.",
 	"At last. All six stones obey to me. The universe awaits."]
 const DIALOGUE = preload("res://scenes/dialogbox.tscn")
-func display_dialogu(text : String):
-	var box= DIALOGUE.instantiate()
-	get_tree().current_scene.add_child(box)
+func display_dialogu(text: String) -> void:
+	var box = DIALOGUE.instantiate()
+	get_tree().current_scene.add_child.call_deferred(box)
+	await box.ready
 	box.start(text)
 	await box.finished

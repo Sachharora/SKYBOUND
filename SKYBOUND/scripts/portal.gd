@@ -9,6 +9,8 @@ func _on_body_entered(body: Node2D) -> void:
 	if used== true or not body.has_method("bounce"):
 		return
 	used = true
+	if Global.current_level <= Global.level_end_lines.size():
+		await Global.display_dialogu(Global.level_end_lines[Global.current_level-1])
 	Global.current_level = Global.current_level +1
 	Global.levelstartscore = Global.score
 	get_tree().change_scene_to_file.call_deferred(next_level)
