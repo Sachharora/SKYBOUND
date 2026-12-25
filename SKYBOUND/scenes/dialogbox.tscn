@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://sx6pb2ke73no"]
+
+[ext_resource type="Script" uid="uid://d3bq74ekx5bou" path="res://scripts/dialogbox.gd" id="1_ajgfv"]
+[ext_resource type="FontFile" uid="uid://bdb7o501fnaqe" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="1_e3y80"]
+
+[node name="dialogbox" type="CanvasLayer" unique_id=450316841]
+script = ExtResource("1_ajgfv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1626461759]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 0.5)
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=391167649]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1587710714]
+layout_mode = 2
+
+[node name="thanos" type="Label" parent="PanelContainer/VBoxContainer" unique_id=1432487875]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.627451, 0.1254902, 0.9411765, 1)
+theme_override_fonts/font = ExtResource("1_e3y80")
+text = "THANOS"
+
+[node name="text" type="Label" parent="PanelContainer/VBoxContainer" unique_id=361288523]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("1_e3y80")
+theme_override_font_sizes/font_size = 24
+autowrap_mode = 2
+
+[node name="hint" type="Label" parent="PanelContainer/VBoxContainer" unique_id=351790652]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_e3y80")
+text = "press space"
+uppercase = true
