@@ -217,7 +217,6 @@ position = Vector2(9850, -1265)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1875889485]
 stream = ExtResource("7_guvtl")
-autoplay = true
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=501942224]
 

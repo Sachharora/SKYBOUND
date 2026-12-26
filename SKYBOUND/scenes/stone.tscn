@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://duiyncj78v4ni"]
+
+[ext_resource type="Script" uid="uid://dasxhy8ppsrst" path="res://scripts/stone.gd" id="1_tuldt"]
+[ext_resource type="AudioStream" uid="uid://dij3njyennfqb" path="res://assets/sounds/power_up.wav" id="2_f651v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vsnn8"]
+radius = 20.0
+
+[node name="stone" type="Area2D" unique_id=1952235097]
+script = ExtResource("1_tuldt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=352906242]
+shape = SubResource("CircleShape2D_vsnn8")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=883856776]
+stream = ExtResource("2_f651v")

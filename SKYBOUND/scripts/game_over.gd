@@ -8,7 +8,7 @@ func _ready() -> void:
 	$AudioStreamPlayer.play()
 	get_tree().paused = true
 	$VBoxContainer/Button.pressed.connect(_on_play_again_pressed)
-
+	$VBoxContainer/Button.grab_focus()
 func _on_play_again_pressed() -> void:
 	Global.click_button_tap_sound()
 	Global.score = Global.levelstartscore

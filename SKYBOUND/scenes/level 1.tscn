@@ -230,7 +230,6 @@ position = Vector2(9900, -2357)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1875889485]
 stream = ExtResource("9_0tnpc")
-autoplay = true
 
 [node name="start border" type="StaticBody2D" parent="." unique_id=501942224]
 

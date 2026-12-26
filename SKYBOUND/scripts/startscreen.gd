@@ -1,4 +1,6 @@
 extends Control
+func _ready() -> void:
+	$VBoxContainer/Button.grab_focus()
 func _on_play_pressed() -> void:
 	Global.click_button_tap_sound()
 	Global.new_game()
