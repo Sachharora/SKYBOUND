@@ -1,0 +1,15 @@
+res://scenes/player.tscn::be651af87ac03ac1e3d6f37a32ef5395::1798128761::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://scenes/TRAMPOLINE.tscn::553ea6ab76181bb8e1907b40a4a1744a::1797781768::res://.godot/exported/133200997/export-02bffb1d5eaf0ce4e6c81c75a17cb1a4-TRAMPOLINE.scn
+res://addons/godot_super-wakatime/api_key_prompt.tscn::a6988a5ba43d5aa92a08f216c1db28db::1797669881::res://.godot/exported/133200997/export-cd8705cb5e2533bd79c64579ac674dae-api_key_prompt.scn
+res://addons/godot_super-wakatime/counter.tscn::7f13ad35960e259f6de719f9785ce249::1797669881::res://.godot/exported/133200997/export-4af6c9115c1c285af5925fa1ce6a526e-counter.scn
+res://scenes/coins.tscn::6ad7d951686dede03fe4842870b57b0c::1797781768::res://.godot/exported/133200997/export-adac55b6559ae93897bacfbab113c00b-coins.scn
+res://scenes/GAME_OVER.tscn::dabfcb42952c91487ca6655dbb21930e::1798132855::res://.godot/exported/133200997/export-d4d979f323d9fb75263114997295962a-GAME_OVER.scn
+res://scenes/hud.tscn::4250a5a9b32d5e724ca64425dde2905d::1798216001::res://.godot/exported/133200997/export-38bf74ff262409a94a41206b2b776d33-hud.scn
+res://scenes/level 1.tscn::5032c955be9d1282eee5f329ee214685::1798045391::res://.godot/exported/133200997/export-876d829c7044f3fc25cc8983140c7638-level 1.scn
+res://scenes/level_2.tscn::5cee2a104469082caf5198e597e01261::1797950162::res://.godot/exported/133200997/export-b9b238992d98ac928d045ce276500b1b-level_2.scn
+res://scenes/parallax_bg.tscn::400cf7e87d35ba534e9ea062189840fc::1797782083::res://.godot/exported/133200997/export-0b5dbed2eb66c7ef560a6c05a8950315-parallax_bg.scn
+res://scenes/portal.tscn::30c8477a44a21fd9615cbaa1473b489f::1797781768::res://.godot/exported/133200997/export-f074f8226365829507402181bf60e300-portal.scn
+res://scenes/slime.tscn::0748f9b0028d034f16b52f965e59f715::1797950767::res://.godot/exported/133200997/export-cfec31ac835903e5b6c8af87b017aecf-slime.scn
+res://scenes/spike(temp).tscn::9d95adcf2c5cd759356a8853487fa5dc::1798034471::res://.godot/exported/133200997/export-945461b0e193293e351594c94896e70f-spike(temp).scn
+res://scenes/startscreen.tscn::62294d950d4372c41dbb275c1955c764::1797781728::res://.godot/exported/133200997/export-9bd04b3ca0bdcd0d403dc13438d1e8ac-startscreen.scn
+res://scenes/dialogbox.tscn::07e439ecbf0589c73939f5145af7c7d5::1798216476::res://.godot/exported/133200997/export-c1f6f36480740d91c57c33c59d6f4a78-dialogbox.scn
