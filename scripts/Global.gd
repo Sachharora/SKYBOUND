@@ -1,5 +1,7 @@
 extends Node
+
 signal stone_collected
+
 var score: int=0
 var levelstartscore=0
 var current_level = 1

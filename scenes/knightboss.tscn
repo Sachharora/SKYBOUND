@@ -1,0 +1,229 @@
+[gd_scene format=3 uid="uid://bi50oea8h846v"]
+
+[ext_resource type="Script" uid="uid://fbsw4dk6w6h4" path="res://scripts/knightboss.gd" id="1_cmv1b"]
+[ext_resource type="Texture2D" uid="uid://2nt82r0v8yn8" path="res://assets/sprites/knight.png" id="1_h6uvv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h6uvv"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(0, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lsexa"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(32, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_voq3x"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(64, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ikly5"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(96, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngt1r"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(128, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ka5j5"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(160, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkbge"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(192, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwdsb"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(224, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_be2q7"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(0, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tm6rq"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(32, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fs45"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(64, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c8270"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(96, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmv1b"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q31w4"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6oe5g"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bl5c"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0mml8"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j073o"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jq0ej"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shsys"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2h6ir"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(128, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmhe1"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(160, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ciips"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(192, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4cdi1"]
+atlas = ExtResource("1_h6uvv")
+region = Rect2(224, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o68fh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h6uvv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lsexa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_voq3x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ikly5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ngt1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ka5j5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wkbge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwdsb")
+}],
+"loop": 0,
+"name": &"barrelroll",
+"speed": 16.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_be2q7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tm6rq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0fs45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c8270")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cmv1b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q31w4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6oe5g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bl5c")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0mml8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j073o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jq0ej")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shsys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2h6ir")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mmhe1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ciips")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4cdi1")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ox1cn"]
+size = Vector2(14, 19)
+
+[node name="Knightboss" type="CharacterBody2D" unique_id=897773204]
+scale = Vector2(3, 3)
+collision_layer = 2
+script = ExtResource("1_cmv1b")
+max_health = null
+walk_speed = null
+chargespeed = null
+boss_color = null
+arena_half_width = null
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=406947645]
+position = Vector2(0, -12)
+sprite_frames = SubResource("SpriteFrames_o68fh")
+animation = &"barrelroll"
+frame = 7
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1445591415]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_ox1cn")
+
+[node name="hitbox" type="Area2D" parent="." unique_id=496693004]
+
+[node name="health" type="ProgressBar" parent="." unique_id=597386462]
+custom_minimum_size = Vector2(40, 4)
+offset_left = -20.0
+offset_top = -34.0
+offset_right = 20.0
+offset_bottom = -30.0
+show_percentage = false

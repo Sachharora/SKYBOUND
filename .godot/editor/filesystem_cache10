@@ -1,11 +1,11 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798374256
+::res://::1798553793
 export_presets.cfg::TextFile::-1::1798216623::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::1313478144043704161::1794659785::1794659785::1::::<><><>0<>0<>436313d6d3e319b1b58bab233918b38b<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 index.apple-touch-icon.png::CompressedTexture2D::2118114275999623539::1794708070::1794708280::1::::<><><>0<>0<>cd500c843b908ef0b635773f2a156cd2<>res://.godot/imported/index.apple-touch-icon.png-8085a11cc297d91deb55511843765958.ctex::
 index.icon.png::CompressedTexture2D::4564357582882830285::1794708070::1794708280::1::::<><><>0<>0<>bf20a33422e8eedc8fe90e17fe1fffb1<>res://.godot/imported/index.icon.png-5665fad188e88d1e882500a4376bfe02.ctex::
 index.png::CompressedTexture2D::4270489408531684426::1794708070::1794708280::1::::<><><>0<>0<>68e926d9825e88544e00d8367b981928<>res://.godot/imported/index.png-5122033cac747157decad52589e2295c.ctex::
-knightboss.tscn::PackedScene::3011405902956439103::1798373628::0::1::::<><><>0<>0<><>::
+README.md::TextFile::-1::1798126448::0::1::::<><><>0<>0<><>::
 ::res://addons/::1798298922
 ::res://addons/godot_super-wakatime/::1798298922
 api_key_prompt.tscn::PackedScene::3919262858641749045::1798298922::0::1::::<><><>0<>0<><>::
@@ -53,28 +53,29 @@ world_tileset.png::CompressedTexture2D::3335216965145767990::1794666495::1797781
 2.png::CompressedTexture2D::4979975176013580512::1794692731::1797782084::1::::<><><>0<>0<>eddc1a6c12fc2abae8b944e9568aa9fb<>res://.godot/imported/2.png-25227d797107ef9958b60520c61142a8.ctex::
 3.png::CompressedTexture2D::7529900423341645405::1794692731::1797782084::1::::<><><>0<>0<>3c07975a8410898f3c8ea94b89066101<>res://.godot/imported/3.png-e3eda03f68ba65eff6d6898ffc59d4e2.ctex::
 night sky.png::CompressedTexture2D::8892041410787660477::1794692731::1797782084::1::::<><><>0<>0<>588dde0971ed26e1af98377409f1062a<>res://.godot/imported/night sky.png-d26055df2f492f0c8c0ea9832106d462.ctex::
-::res://scenes/::1798374011
+::res://scenes/::1798467370
 coins.tscn::PackedScene::4760539731525643321::1797781768::0::1::::<><><>0<>0<><>::uid://cvqotwurpuwr0::::res://assets/sprites/coin.png<>uid://hg38j1a0661b::::res://scripts/coins.gd<>uid://d3jgqgvk2s65u::::res://assets/sounds/coin.wav
 dialogbox.tscn::PackedScene::1312788982206351096::1798271147::0::1::::<><><>0<>0<><>::uid://d3bq74ekx5bou::::res://scripts/dialogbox.gd<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf
 GAME_OVER.tscn::PackedScene::2812638285391020992::1798132855::0::1::::<><><>0<>0<><>::uid://c4it8tmegkebu::::res://scripts/game_over.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf<>uid://c5jxbguadbmux::::res://assets/music/GTA WASTED.mp3
 hud.tscn::PackedScene::7985782366175082112::1798274282::0::1::::<><><>0<>0<><>::uid://bjj4hagbfh82d::::res://scripts/hud.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf<>uid://dpydcoefp31va::::res://assets/sprites/singledisplaycoin.png<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf
-level 1.tscn::PackedScene::1008837213833094241::1798373627::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b8b1oe4vq2qg2::::res://scenes/spike(temp).tscn<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://duiyncj78v4ni::::res://scenes/stone.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn
-level_2.tscn::PackedScene::5281227179873983223::1798371602::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn
+level 1.tscn::PackedScene::1008837213833094241::1798467370::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b8b1oe4vq2qg2::::res://scenes/spike(temp).tscn<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://duiyncj78v4ni::::res://scenes/stone.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn
+level_2.tscn::PackedScene::5281227179873983223::1798374746::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn
 parallax_bg.tscn::PackedScene::7817498425938595497::1797782083::0::1::::<><><>0<>0<><>::uid://do5og2y3euld2::::res://assets/sprites/png/0.png<>uid://d0in61obd8ln4::::res://assets/sprites/png/1.png<>uid://cc7lp048hpbpw::::res://assets/sprites/png/2.png<>uid://dfjsmh8fo3duj::::res://assets/sprites/png/3.png
 player.tscn::PackedScene::7959405015341785809::1798128761::0::1::::<><><>0<>0<><>::uid://bqj6i0xamdiog::::res://scripts/player.gd<>uid://cmc6ie3us6k4u::::res://assets/sprites/luffy'forward.png<>uid://bsqrscr8t0aup::::res://assets/sounds/freesound_community-boing-101318.mp3<>uid://dim3ofg636naf::::res://assets/music/soundreality-whoosh-bamboo-389752_hA2CDRsL.mp3
 portal.tscn::PackedScene::2765962806247039414::1797781768::0::1::::<><><>0<>0<><>::uid://ca0ryhu2yio57::::res://assets/sprites/portal-Sheet (1).png<>uid://cultjun2t25kw::::res://scripts/portal.gd
+knightboss.tscn::PackedScene::3011405902956439103::1798373628::0::1::::<><><>0<>0<><>::
 shot.tscn::PackedScene::1123422368144733433::1798372827::0::1::::<><><>0<>0<><>::uid://du6vehcdagaa5::::res://scripts/shot.gd<>uid://kygop4uj75jk::::res://assets/sprites/attack.png
 slime.tscn::PackedScene::7919661035920599950::1797950767::0::1::::<><><>0<>0<><>::uid://d1pe8angp2y45::::res://scripts/slime.gd<>uid://c2bdftm6yfski::::res://assets/sprites/slime_green.png<>uid://dvajqnxmehs1s::::res://assets/sounds/slick.mp3
 spike(temp).tscn::PackedScene::4706320800298159967::1798034471::0::1::::<><><>0<>0<><>::uid://de2rcfta7v2tk::::res://scripts/spike(temp).gd<>uid://cfgkqr5dtp7ev::::res://assets/sprites/16-bit-spike-Sheet.png
 startscreen.tscn::PackedScene::7121433466069582843::1797781728::0::1::::<><><>0<>0<><>::uid://d0mraiw1cjxrb::::res://scripts/startscreen.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf
 stone.tscn::PackedScene::8581034489468419886::1798374011::0::1::::<><><>0<>0<><>::uid://dasxhy8ppsrst::::res://scripts/stone.gd<>uid://dij3njyennfqb::::res://assets/sounds/power_up.wav
 TRAMPOLINE.tscn::PackedScene::2433439595707617959::1797781768::0::1::::<><><>0<>0<><>::uid://ysy170mht122::::res://scripts/area_2d.gd<>uid://cet3ws0w3yn63::::res://assets/sprites/images__1_-removebg-preview.png<>uid://bsqrscr8t0aup::::res://assets/sounds/freesound_community-boing-101318.mp3
-::res://scripts/::1798373937
+::res://scripts/::1798467370
 area_2d.gd::GDScript::1723196405276447841::1797952325::0::1::::<>Area2D<><>0<>0<><>::
 coins.gd::GDScript::505467691896637561::1797947689::0::1::::<>Area2D<><>0<>0<><>::
 dialogbox.gd::GDScript::9127644197830132372::1798269730::0::1::::<>CanvasLayer<><>0<>0<><>::
 game_over.gd::GDScript::6826046425654506998::1798271147::0::1::::<>CanvasLayer<><>0<>0<><>::
-Global.gd::GDScript::4433823952492483973::1798274282::0::1::::<>Node<><>0<>0<><>::
+Global.gd::GDScript::4433823952492483973::1798467370::0::1::::<>Node<><>0<>0<><>::
 hud.gd::GDScript::3038472978890750021::1798271638::0::1::::<>CanvasLayer<><>0<>0<><>::
 player.gd::GDScript::3529919443445575578::1798372679::0::1::::<>CharacterBody2D<><>0<>0<><>::
 portal.gd::GDScript::6200497162251917578::1798296228::0::1::::<>AnimatedSprite2D<><>0<>0<><>::

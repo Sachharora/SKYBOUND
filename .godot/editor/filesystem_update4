@@ -1,1 +1,2 @@
-res://scenes/level_2.tscn
+res://scenes/knightboss.tscn
+res://scripts/knightboss.gd
