@@ -197,15 +197,13 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ox1cn"]
 size = Vector2(14, 19)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vsnn8"]
+size = Vector2(18, 22)
+
 [node name="Knightboss" type="CharacterBody2D" unique_id=897773204]
 scale = Vector2(3, 3)
 collision_layer = 2
 script = ExtResource("1_cmv1b")
-max_health = null
-walk_speed = null
-chargespeed = null
-boss_color = null
-arena_half_width = null
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=406947645]
 position = Vector2(0, -12)
@@ -219,6 +217,10 @@ position = Vector2(0, -10)
 shape = SubResource("RectangleShape2D_ox1cn")
 
 [node name="hitbox" type="Area2D" parent="." unique_id=496693004]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hitbox" unique_id=1783400760]
+position = Vector2(0, -11)
+shape = SubResource("RectangleShape2D_vsnn8")
 
 [node name="health" type="ProgressBar" parent="." unique_id=597386462]
 custom_minimum_size = Vector2(40, 4)
