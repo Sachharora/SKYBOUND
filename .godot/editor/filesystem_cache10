@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798806165
+::res://::1798820092
 export_presets.cfg::TextFile::-1::1798567074::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::1313478144043704161::1794659785::1794659785::1::::<><><>0<>0<>436313d6d3e319b1b58bab233918b38b<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 index.apple-touch-icon.png::CompressedTexture2D::2118114275999623539::1794708070::1794708280::1::::<><><>0<>0<>cd500c843b908ef0b635773f2a156cd2<>res://.godot/imported/index.apple-touch-icon.png-8085a11cc297d91deb55511843765958.ctex::
@@ -54,14 +54,14 @@ yeti.png::CompressedTexture2D::6243481186908668693::1798659385::1798659386::1:::
 2.png::CompressedTexture2D::4979975176013580512::1794692731::1797782084::1::::<><><>0<>0<>eddc1a6c12fc2abae8b944e9568aa9fb<>res://.godot/imported/2.png-25227d797107ef9958b60520c61142a8.ctex::
 3.png::CompressedTexture2D::7529900423341645405::1794692731::1797782084::1::::<><><>0<>0<>3c07975a8410898f3c8ea94b89066101<>res://.godot/imported/3.png-e3eda03f68ba65eff6d6898ffc59d4e2.ctex::
 night sky.png::CompressedTexture2D::8892041410787660477::1794692731::1797782084::1::::<><><>0<>0<>588dde0971ed26e1af98377409f1062a<>res://.godot/imported/night sky.png-d26055df2f492f0c8c0ea9832106d462.ctex::
-::res://scenes/::1798739282
+::res://scenes/::1798819828
 coins.tscn::PackedScene::4760539731525643321::1797781768::0::1::::<><><>0<>0<><>::uid://cvqotwurpuwr0::::res://assets/sprites/coin.png<>uid://hg38j1a0661b::::res://scripts/coins.gd<>uid://d3jgqgvk2s65u::::res://assets/sounds/coin.wav
 dialogbox.tscn::PackedScene::1312788982206351096::1798271147::0::1::::<><><>0<>0<><>::uid://d3bq74ekx5bou::::res://scripts/dialogbox.gd<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf
 GAME_OVER.tscn::PackedScene::2812638285391020992::1798132855::0::1::::<><><>0<>0<><>::uid://c4it8tmegkebu::::res://scripts/game_over.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf<>uid://c5jxbguadbmux::::res://assets/music/GTA WASTED.mp3
 hud.tscn::PackedScene::7985782366175082112::1798274282::0::1::::<><><>0<>0<><>::uid://bjj4hagbfh82d::::res://scripts/hud.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf<>uid://dpydcoefp31va::::res://assets/sprites/singledisplaycoin.png<>uid://bdb7o501fnaqe::::res://assets/fonts/PixelOperator8-Bold.ttf
 knightboss.tscn::PackedScene::3011405902956439103::1798659127::0::1::::<><><>0<>0<><>::uid://fbsw4dk6w6h4::::res://scripts/knightboss.gd<>uid://2nt82r0v8yn8::::res://assets/sprites/knight.png
 level 1.tscn::PackedScene::1008837213833094241::1798467370::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b8b1oe4vq2qg2::::res://scenes/spike(temp).tscn<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://duiyncj78v4ni::::res://scenes/stone.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn
-level_2.tscn::PackedScene::5281227179873983223::1798374746::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn
+level_2.tscn::PackedScene::5281227179873983223::1798819828::0::1::::<><><>0<>0<><>::uid://djm4b62meagej::::res://scenes/parallax_bg.tscn<>uid://dlnuic2kr72n2::::res://scenes/player.tscn<>uid://dl1mw0f3jts7q::::res://scenes/hud.tscn<>uid://bnrush1ibk4gw::::res://assets/sprites/world_tileset.png<>uid://bfn4ad2720ek1::::res://scenes/portal.tscn<>uid://g0modtlhcdtx::::res://scenes/yetiboss.tscn<>uid://c5shsj31tbn30::::res://assets/sounds/supracode-classic-platformer-music-398932.mp3<>uid://b83bnnkcf3r5j::::res://scenes/coins.tscn<>uid://dk3lwpf5rxbra::::res://scenes/slime.tscn<>uid://baw1nof2ldkl8::::res://scenes/TRAMPOLINE.tscn
 parallax_bg.tscn::PackedScene::7817498425938595497::1797782083::0::1::::<><><>0<>0<><>::uid://do5og2y3euld2::::res://assets/sprites/png/0.png<>uid://d0in61obd8ln4::::res://assets/sprites/png/1.png<>uid://cc7lp048hpbpw::::res://assets/sprites/png/2.png<>uid://dfjsmh8fo3duj::::res://assets/sprites/png/3.png
 player.tscn::PackedScene::7959405015341785809::1798128761::0::1::::<><><>0<>0<><>::uid://bqj6i0xamdiog::::res://scripts/player.gd<>uid://cmc6ie3us6k4u::::res://assets/sprites/luffy'forward.png<>uid://bsqrscr8t0aup::::res://assets/sounds/freesound_community-boing-101318.mp3<>uid://dim3ofg636naf::::res://assets/music/soundreality-whoosh-bamboo-389752_hA2CDRsL.mp3
 portal.tscn::PackedScene::2765962806247039414::1797781768::0::1::::<><><>0<>0<><>::uid://ca0ryhu2yio57::::res://assets/sprites/portal-Sheet (1).png<>uid://cultjun2t25kw::::res://scripts/portal.gd
@@ -71,8 +71,8 @@ spike(temp).tscn::PackedScene::4706320800298159967::1798034471::0::1::::<><><>0<
 startscreen.tscn::PackedScene::7121433466069582843::1797781728::0::1::::<><><>0<>0<><>::uid://d0mraiw1cjxrb::::res://scripts/startscreen.gd<>uid://b2r368tji8t4e::::res://assets/fonts/PixelOperator8.ttf
 stone.tscn::PackedScene::8581034489468419886::1798374011::0::1::::<><><>0<>0<><>::uid://dasxhy8ppsrst::::res://scripts/stone.gd<>uid://dij3njyennfqb::::res://assets/sounds/power_up.wav
 TRAMPOLINE.tscn::PackedScene::2433439595707617959::1797781768::0::1::::<><><>0<>0<><>::uid://ysy170mht122::::res://scripts/area_2d.gd<>uid://cet3ws0w3yn63::::res://assets/sprites/images__1_-removebg-preview.png<>uid://bsqrscr8t0aup::::res://assets/sounds/freesound_community-boing-101318.mp3
-yetiboss.tscn::PackedScene::473496298138115913::1798739282::0::1::::<><><>0<>0<><>::uid://dax1obv1dyu0p::::res://scripts/yetiboss.gd<>uid://cu7nht0nku486::::res://assets/sprites/yeti.png
-::res://scripts/::1798740853
+yetiboss.tscn::PackedScene::473496298138115913::1798807897::0::1::::<><><>0<>0<><>::uid://dax1obv1dyu0p::::res://scripts/yetiboss.gd<>uid://cu7nht0nku486::::res://assets/sprites/yeti.png
+::res://scripts/::1798819806
 area_2d.gd::GDScript::1723196405276447841::1797952325::0::1::::<>Area2D<><>0<>0<><>::
 coins.gd::GDScript::505467691896637561::1797947689::0::1::::<>Area2D<><>0<>0<><>::
 dialogbox.gd::GDScript::9127644197830132372::1798269730::0::1::::<>CanvasLayer<><>0<>0<><>::
@@ -87,4 +87,4 @@ slime.gd::GDScript::9015439471525174176::1797950560::0::1::::<>CharacterBody2D<>
 spike(temp).gd::GDScript::7496791677467540964::1798034469::0::1::::<>Area2D<><>0<>0<><>::
 startscreen.gd::GDScript::8939788319312732871::1798271066::0::1::::<>Control<><>0<>0<><>::
 stone.gd::GDScript::7197831154284595419::1798373937::0::1::::<>Area2D<><>0<>0<><>::
-yetiboss.gd::GDScript::7208346468499814817::1798740853::0::1::::<>CharacterBody2D<><>0<>0<><>::
+yetiboss.gd::GDScript::7208346468499814817::1798819806::0::1::::<>CharacterBody2D<><>0<>0<><>::

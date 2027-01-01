@@ -231,14 +231,6 @@ layer_0/tile_data = PackedInt32Array(-4, 458752, 0, -3, 458752, 0, -2, 458752, 0
 z_index = 2
 position = Vector2(9850, -1265)
 
-[node name="yetiboss" parent="." unique_id=338060385 instance=ExtResource("6_que50")]
-position = Vector2(8475, -1311)
-max_health = 10
-walk_speed = 65
-chargespeed = 400
-boss_color = Color(0.7, 0.85, 1, 1)
-arena_half_width = 450
-
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1875889485]
 stream = ExtResource("7_guvtl")
 
@@ -378,3 +370,6 @@ position = Vector2(7069, -1022)
 position = Vector2(5247, -89)
 scale = Vector2(4, 4)
 BOUNCE = -1600
+
+[node name="yetiboss" parent="." unique_id=338060385 instance=ExtResource("6_que50")]
+position = Vector2(8411, -1310)
