@@ -1,2 +1,3 @@
-res://test_level.tscn
-res://scripts/knightboss.gd
+res://scenes/yetiboss.tscn
+res://scripts/yetiboss.gd
+res://scenes/level_2.tscn

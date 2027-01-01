@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dl1mw0f3jts7q" path="res://scenes/hud.tscn" id="3_hey2k"]
 [ext_resource type="Texture2D" uid="uid://bnrush1ibk4gw" path="res://assets/sprites/world_tileset.png" id="4_172wr"]
 [ext_resource type="PackedScene" uid="uid://bfn4ad2720ek1" path="res://scenes/portal.tscn" id="6_fldb1"]
+[ext_resource type="PackedScene" uid="uid://g0modtlhcdtx" path="res://scenes/yetiboss.tscn" id="6_que50"]
 [ext_resource type="AudioStream" uid="uid://c5shsj31tbn30" path="res://assets/sounds/supracode-classic-platformer-music-398932.mp3" id="7_guvtl"]
 [ext_resource type="PackedScene" uid="uid://b83bnnkcf3r5j" path="res://scenes/coins.tscn" id="8_ne2mo"]
 [ext_resource type="PackedScene" uid="uid://dk3lwpf5rxbra" path="res://scenes/slime.tscn" id="9_6cvei"]
@@ -230,6 +231,14 @@ layer_0/tile_data = PackedInt32Array(-4, 458752, 0, -3, 458752, 0, -2, 458752, 0
 z_index = 2
 position = Vector2(9850, -1265)
 
+[node name="yetiboss" parent="." unique_id=338060385 instance=ExtResource("6_que50")]
+position = Vector2(8475, -1311)
+max_health = 10
+walk_speed = 65
+chargespeed = 400
+boss_color = Color(0.7, 0.85, 1, 1)
+arena_half_width = 450
+
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1875889485]
 stream = ExtResource("7_guvtl")
 
@@ -361,9 +370,6 @@ position = Vector2(671, -63)
 
 [node name="slime12" parent="slime_collection" unique_id=551104701 instance=ExtResource("9_6cvei")]
 position = Vector2(7265, -1149)
-
-[node name="slime13" parent="slime_collection" unique_id=870902136 instance=ExtResource("9_6cvei")]
-position = Vector2(8415, -1278)
 
 [node name="slime14" parent="slime_collection" unique_id=1814271917 instance=ExtResource("9_6cvei")]
 position = Vector2(7069, -1022)

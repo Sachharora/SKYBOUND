@@ -20,8 +20,8 @@ func _ready() -> void:
 	startx = global_position.x
 	$AnimatedSprite2D.modulate = boss_color
 	$health.max_value = max_health
-	$health.value = health
-	_set_state(state.walk, 2.5)#will add this function later
+	$health.value = health	
+	_set_state(state.walk, 2.5)
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity = velocity + (get_gravity()*delta)
@@ -32,7 +32,7 @@ func _physics_process(delta: float) -> void:
 	state_timer -= delta
 	match current_state:
 		state.walk:
-			_faceplayer()#will add this later too
+			_faceplayer()
 			velocity.x = 0.0 if _at_edge( ) else direction * walk_speed
 			if state_timer <=0:
 				_set_state(state.telegraph,0.7)
@@ -41,7 +41,7 @@ func _physics_process(delta: float) -> void:
 			if state_timer<= 0:
 				_set_state(state.charge, 0.9)
 		state.charge:
-			velocity.x = direction*chargespeed *rage()#will add a rage function later
+			velocity.x = direction*chargespeed *rage()
 			if state_timer<=0 or is_on_wall() or _at_edge():
 				_set_state (state.stunned,1.3 )
 		state.stunned:
